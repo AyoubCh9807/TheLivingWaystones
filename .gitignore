@@ -1,0 +1,43 @@
+# Gradle and build output
+.gradle/
+build/
+out/
+bin/
+classes/
+
+# Minecraft run folders
+run/
+runs/
+run-data/
+
+# IDEs
+.vscode/
+.idea/
+*.iml
+*.ipr
+*.iws
+.classpath
+.project
+.settings/
+.metadata/
+*.launch
+eclipse/
+
+# Logs, backups, temp files
+*.log
+*.bak
+*.tmp
+hs_err_pid*
+replay_pid*
+
+# OS junk
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Secrets
+.env
+*.key
+
+# Keep the Gradle wrapper
+!gradle/wrapper/gradle-wrapper.jar
