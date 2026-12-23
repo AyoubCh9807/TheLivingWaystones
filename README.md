@@ -36,4 +36,4 @@ Pull requests are welcome. They are merged only after my approval.
 
 ## Credits
 
-Made by itercio.
+Fully coded by itercio.
