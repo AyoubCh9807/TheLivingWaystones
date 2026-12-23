@@ -37,3 +37,7 @@ Pull requests are welcome. They are merged only after my approval.
 ## Credits
 
 Fully coded by itercio.
+
+## License
+
+All Rights Reserved. See LICENSE.txt.
